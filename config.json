@@ -1,0 +1,7 @@
+{
+  "interval_ms": 1000,
+  "show_ghost": true,
+  "movement_mode": "continuous",
+  "text_color_mode": "rgb",
+  "kichiku_mode": false
+}

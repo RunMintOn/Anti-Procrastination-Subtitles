@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# PyInstaller
+#  Usually these files are written by a python script, so they may be deleted
+#  and recovered.
+build/
+dist/
+*.spec
+
+# IDEs
+.idea/
+.vscode/
+.trae/
+
+# Local config
+# config.json
+# quotes.txt
+# encouragements.txt
